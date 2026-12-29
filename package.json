@@ -12,6 +12,7 @@
   "type": "module",
   "dependencies": {
     "dotenv": "^18.0.10",
-    "openai": "^7.82.1"
+    "openai": "^7.82.1",
+    "readline-sync": "^1.4.10"
   }
 }
