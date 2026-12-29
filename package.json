@@ -6,11 +6,12 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["blyaat"],
+  "keywords": [
+    "blyaat"
+  ],
   "type": "module",
   "dependencies": {
-    "@ai-sdk/groq": "^4.0.100",
-    "ai": "^7.1.16",
-    "dotenv": "^18.0.10"
+    "dotenv": "^18.0.10",
+    "openai": "^7.82.1"
   }
 }
