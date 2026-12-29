@@ -65,6 +65,10 @@ while (true) {
     });
 
     const result = chat.choices[0].message.content;
+
+    console.log("----------------Ai START--------------");
+    console.log(result);
+    console.log("----------------Ai End--------------");
     messages.push({ role: "assistant", content: result });
 
     const call = JSON.parse(result);
